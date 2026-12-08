@@ -2,6 +2,15 @@
 
 本文件记录方法论版本的可见变化。
 
+## [0.2.0] - 2026-12-08
+
+- 精简与去束缚化重构：将方法论定位为“以原则和结果为中心的软件工程手册”，而非僵化的流程法典。
+- 在 `core/00-principles.md` 新增“最小必要约束（Minimum Necessary Constraints）”核心原则与三层规范分级（Tier 1 不可违反原则 / Tier 2 按风险启用的工程实践 / Tier 3 可选参考材料）。
+- 明确“角色代表逻辑职责，不等于必须创建独立 Agent”，仅在独立性、并行性或专业能力确实带来收益时才创建子 Agent。
+- 重构 `core/02-lifecycle.md`、`core/04-quality-and-evaluation.md`、`core/08-task-sizing-and-risk.md` 及 `agents/`、`skills/`，从规定内部思考步骤转向约束交付证据、结果质量与不可违反边界。
+- 明确 `protocols/` 仅在多 Agent 交接、结构化自动化或需要机器解析时使用，避免单 Agent 轻量任务的形式负担。
+- 对齐生命周期退出条件与风险分级：评测报告仅在执行评测时要求；R2 实践可按风险裁剪并说明替代验证，R3 继续要求完整质量保障。
+
 ## [0.1.0] - 2026-12-08
 
 - 建立跨 Agent、跨项目的 Agent Engineering Playbook 第一版。
