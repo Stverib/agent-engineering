@@ -97,3 +97,7 @@ Agent 输出的 PASS 不等于产品验收通过；测试通过也不证明所�
 - Claude Code 项目记忆与指令：<https://code.claude.com/docs/en/memory>
 
 这些标准只用于提高可移植性，不意味着所有 Agent 产品具有完全一致的 Skill 自动发现或上下文注入行为。
+
+## 11. 许可证
+
+本项目采用 [Apache License 2.0](LICENSE) 授权，允许商业使用、修改与再分发，需保留版权与许可声明，并附上许可证全文。
